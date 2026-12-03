@@ -1,6 +1,6 @@
 # KontakManajer (`examples-contact-manager`)
 
-Proyek contoh lengkap **Pakem Framework** (`v1.2.5`) yang menjadi referensi langsung dari tutorial di [pakem.my.id](https://pakem.my.id):
+Proyek contoh lengkap **Pakem Framework** (`v1.2.6`) yang menjadi referensi langsung dari tutorial di [pakem.my.id](https://pakem.my.id):
 - **Basic Auth** (Login, Register, Logout, Session, Password Hashing, `Router::auth()`)
 - **Semua Jenis Form Input HTML** (`text`, `email`, `tel`, `select`, `radio`, `date`, `checkbox`, `range`, `color`, `textarea`, dan **upload gambar/avatar** via `PakemMultipart`)
 - **Database SQLite + `#[derive(PakemModel)]`**

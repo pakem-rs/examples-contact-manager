@@ -5,7 +5,7 @@ edition = "2024"
 description = "Contoh aplikasi KontakManajer lengkap dengan Basic Auth, semua tipe form input, dan upload gambar menggunakan Pakem Framework"
 
 [dependencies]
-pakem = "1.2.5"
+pakem = "1.2.6"
 async-trait = "0.1"
 axum = { version = "0.8", features = ["macros", "multipart"] }
 tokio = { version = "1", features = ["full"] }
