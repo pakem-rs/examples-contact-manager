@@ -1,0 +1,15 @@
+[package]
+name = "examples-contact-manager"
+version = "0.1.0"
+edition = "2024"
+description = "Contoh aplikasi KontakManajer lengkap dengan Basic Auth, semua tipe form input, dan upload gambar menggunakan Pakem Framework"
+
+[dependencies]
+pakem = "1.2.5"
+async-trait = "0.1"
+axum = { version = "0.8", features = ["macros", "multipart"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio", "any", "sqlite"] }
+validator = { version = "0.18", features = ["derive"] }
+dotenv = "0.15"
